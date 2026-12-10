@@ -7,7 +7,8 @@ import { useCart } from "../context/cartContext.jsx";
 import { useProductContext } from "../context/ProductContext.jsx";
 
 const links = [
-  { to: "/", label: "المنتجات", end: true },
+  { to: "/", label: "الرئيسية", end: true },
+  { to: "/products", label: "المنتجات" },
   { to: "/allorders", label: "طلباتي" },
 ];
 
